@@ -1,0 +1,6 @@
+{
+  "name": "HisaabClear - One-Tap Customer Hisaab & Reminder",
+  "description": "Fast, mobile-friendly digital ledger for Indian shopkeepers, small businesses, and service providers to track customer credit (Udhaar), payments received (Jama), pending balances in INR, and send one-tap hisaab reminders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
