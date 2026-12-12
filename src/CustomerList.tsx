@@ -1,11 +1,11 @@
 import { ChevronRight, Search, UserPlus, X } from 'lucide-react';
-import type { CustomerFilter, CustomerMetrics, CustomerSort } from '../types';
+import type { CustomerFilter, CustomerMetrics, CustomerSort } from './types';
 import {
   formatDateDisplay,
   formatINR,
   formatPhoneDisplay,
   getInitials,
-} from '../utils/formatters';
+} from './utils/formatters';
 
 interface CustomerListProps {
   customers: CustomerMetrics[];

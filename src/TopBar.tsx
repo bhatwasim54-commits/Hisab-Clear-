@@ -1,5 +1,5 @@
 import { Plus } from 'lucide-react';
-import type { AppView } from '../types';
+import type { AppView } from './types';
 
 interface TopBarProps {
   activeView: AppView;

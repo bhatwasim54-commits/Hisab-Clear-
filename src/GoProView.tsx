@@ -1,5 +1,5 @@
 import { Check } from 'lucide-react';
-import { FREE_CUSTOMER_LIMIT } from '../data/sampleData';
+import { FREE_CUSTOMER_LIMIT } from './data/sampleData';
 
 interface GoProViewProps {
   isPro: boolean;

@@ -22,19 +22,19 @@ import {
   triggerFileDownload,
   validateBackupPayload,
 } from './utils/formatters';
-import { TopBar } from './components/TopBar';
-import { SummaryStrip } from './components/SummaryStrip';
-import { CustomerList } from './components/CustomerList';
-import { CustomerLedger } from './components/CustomerLedger';
+import { TopBar } from './TopBar';
+import { SummaryStrip } from './SummaryStrip';
+import { CustomerList } from './CustomerList';
+import { CustomerLedger } from './CustomerLedger';
 import {
   AddCustomerModal,
   AddTransactionModal,
   EditCustomerModal,
   ShareHisaabModal,
-} from './components/Modals';
-import { BackupRestoreView } from './components/BackupRestoreView';
-import { GoProView } from './components/GoProView';
-import { AdBannerAndFooter } from './components/AdBannerAndFooter';
+} from './src/Modals';
+import { BackupRestoreView } from './BackupRestoreView';
+import { GoProView } from './GoProView';
+import { AdBannerAndFooter } from './AdBannerAndFooter';
 
 function loadInitialData(): AppData {
   try {
