@@ -1,5 +1,5 @@
-import type { DashboardSummary } from '../types';
-import { formatINR } from '../utils/formatters';
+import type { DashboardSummary } from './types';
+import { formatINR } from './utils/formatters';
 
 interface SummaryStripProps {
   summary: DashboardSummary;

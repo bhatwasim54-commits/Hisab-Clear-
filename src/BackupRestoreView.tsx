@@ -6,14 +6,14 @@ import {
   RotateCcw,
   Upload,
 } from 'lucide-react';
-import type { AppData, CustomerMetrics } from '../types';
+import type { AppData, CustomerMetrics } from './types';
 import {
   buildCustomersSummaryCSV,
   formatFullDate,
   getTodayISO,
   triggerFileDownload,
   validateBackupPayload,
-} from '../utils/formatters';
+} from './utils/formatters';
 
 interface BackupRestoreViewProps {
   data: AppData;
@@ -70,8 +70,8 @@ export function BackupRestoreView({
       try {
         const parsed = JSON.parse(String(reader.result));
         const validation = validateBackupPayload(parsed);
-        if (!validation.valid || !validation.data) {
-          setImportError(validation.error ?? 'Invalid backup file format.');
+        if (!validation.valid) {
+          setImportError(validation.error);
           return;
         }
         setPendingImport(validation.data);

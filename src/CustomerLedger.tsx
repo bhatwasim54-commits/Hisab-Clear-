@@ -9,13 +9,13 @@ import {
   Send,
   Trash2,
 } from 'lucide-react';
-import type { CustomerMetrics, TransactionWithBalance } from '../types';
+import type { CustomerMetrics, TransactionWithBalance } from './types';
 import {
   formatDateDisplay,
   formatINR,
   formatPhoneDisplay,
   getInitials,
-} from '../utils/formatters';
+} from './utils/formatters';
 
 interface CustomerLedgerProps {
   metrics: CustomerMetrics | null;
